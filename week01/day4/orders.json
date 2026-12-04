@@ -1,0 +1,12 @@
+[
+  { "id": 1, "customer": "Amina", "city": "Kano", "item": "Phone case", "qty": 2, "price": 45000, "status": "delivered" },
+  { "id": 2, "customer": "Tunde", "city": "Lagos", "item": "Charger", "qty": 0, "price": 8000, "status": "pending" },
+  { "id": 3, "customer": "Zainab", "city": "Abuja", "item": "Headphones", "qty": 1, "price": 30000, "status": "delivered" },
+  { "id": 4, "customer": "Tunde", "city": "Lagos", "item": "Keyboard", "qty": 3, "price": 12000, "status": "delivered" },
+  { "id": 5, "customer": "Amina", "city": "Kano", "item": "Mouse", "qty": 1, "price": 9000, "status": "pending" },
+  { "id": 6, "customer": "Bola", "city": "Lagos", "item": "Monitor", "qty": 1, "price": 85000, "status": "cancelled" },
+  { "id": 7, "customer": "Zainab", "city": "Abuja", "item": "Webcam", "qty": 2, "price": 15000, "status": "delivered" },
+  { "id": 8, "customer": "Musa", "city": "Kano", "item": "Laptop stand", "qty": 1, "price": 22000, "status": "pending" },
+  { "id": 9, "customer": "Bola", "city": "Lagos", "item": "USB hub", "qty": 4, "price": 6000, "status": "delivered" },
+  { "id": 10, "customer": "Musa", "city": "Kano", "item": "Cable", "qty": 5, "price": 2000, "status": "delivered" }
+]

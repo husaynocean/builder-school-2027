@@ -6,5 +6,4 @@ print("I want to build something remarkable with Python by march")
 print(24 * 60)
 print (4 * 7)
 print(99 / 4.5)
-print("k")
-      
+print(99 // 4.5)
